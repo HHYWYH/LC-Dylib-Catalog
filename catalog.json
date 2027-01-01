@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:57:45Z",
+  "generatedAt": "2027-01-01T16:11:19Z",
   "plugins": [
     {
       "approved": {
@@ -456,14 +456,14 @@
     },
     {
       "approved": {
-        "approvedAt": "2027-01-01",
-        "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.0.0/LCSourcesPlus.dylib",
-        "publishedAt": "2026-12-30T06:42:47Z",
-        "sha256": "0b27e4e6d2975988a2889b52dc933814f0294abde1bc7b623a48040499145b74",
+        "approvedAt": "2027-01-02",
+        "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.0/LCSourcesPlus.dylib",
+        "publishedAt": "2027-01-01T16:09:05Z",
+        "sha256": "d09d947325dc58b612a89d6b629846d748a17c3a0cce52d2bae0f32ca5a5cb6c",
         "uuids": {
-          "arm64": "802F89C4F14A30E7B0E6679A2C9806A5"
+          "arm64": "C9B35766E05639A4874C16DCB5422B03"
         },
-        "version": "2.0.0"
+        "version": "2.1.0"
       },
       "assetPattern": "LCSourcesPlus.dylib",
       "author": "HHYWYH",
@@ -491,10 +491,10 @@
       "sourceAvailable": true,
       "status": "active",
       "trustTier": "self",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "latestSeen": null,
       "stars": 44,
-      "size": 3414928
+      "size": 4535264
     }
   ]
 }
