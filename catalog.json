@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:32:15Z",
+  "generatedAt": "2027-01-01T16:48:55Z",
   "plugins": [
     {
       "approved": {
@@ -269,7 +269,7 @@
         "LC-iOSNative"
       ],
       "latestSeen": null,
-      "stars": 32,
+      "stars": 33,
       "size": 1863648
     },
     {
@@ -459,9 +459,9 @@
         "approvedAt": "2027-01-02",
         "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.0/LCSourcesPlus.dylib",
         "publishedAt": "2027-01-01T16:30:40Z",
-        "sha256": "c64d507b547a7dab4450674694cf42f93eb6fc61bb2c98849a4baa0370549ccc",
+        "sha256": "19653b76dc011004d9212a4a19e5d16319314d68a22192a88e6a9dbb5d536a91",
         "uuids": {
-          "arm64": "36369CEBBD6F36D19959532A83A05B44"
+          "arm64": "AA1AB50404F83367AC7D5AB2CBADCD02"
         },
         "version": "2.1.0"
       },
@@ -494,7 +494,7 @@
       "verifiedAt": "2027-01-02",
       "latestSeen": null,
       "stars": 44,
-      "size": 4535104
+      "size": 4584336
     }
   ]
 }
