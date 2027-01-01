@@ -21,6 +21,8 @@
           "type": "string"
         },
         "publishedAt": {
+          "description": "Upstream release published_at (ISO 8601 UTC); required, shown in clients and used for recent-update sorting",
+          "format": "date-time",
           "type": "string"
         },
         "sha256": {
@@ -47,6 +49,7 @@
         "assetURL",
         "sha256",
         "uuids",
+        "publishedAt",
         "approvedAt"
       ],
       "type": "object"

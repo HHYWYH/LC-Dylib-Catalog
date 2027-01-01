@@ -118,6 +118,14 @@ def check_entry(path, entry, errors):
         err("approved.build, when present, must be a non-negative integer")
     if not approved.get("assetURL"):
         err("approved.assetURL is missing")
+    published = approved.get("publishedAt")
+    if not published:
+        err("approved.publishedAt is missing (upstream release "
+            "published_at, ISO 8601 UTC)")
+    elif not re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$",
+                      str(published)):
+        err("approved.publishedAt must be ISO 8601 UTC "
+            "(YYYY-MM-DDTHH:MM:SSZ)")
     sha = approved.get("sha256")
     if not sha:
         err("approved.sha256 is missing")
