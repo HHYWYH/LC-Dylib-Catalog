@@ -40,6 +40,8 @@ jobs:
         with:
           python-version: "3.x"
       - name: Build catalog.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build_catalog.py
       - name: Commit catalog.json if changed
         run: |
