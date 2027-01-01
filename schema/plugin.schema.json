@@ -11,6 +11,11 @@
           "format": "date",
           "type": "string"
         },
+        "build": {
+          "description": "Optional build number within version; same-version updates compare it",
+          "minimum": 0,
+          "type": "integer"
+        },
         "assetURL": {
           "format": "uri",
           "type": "string"

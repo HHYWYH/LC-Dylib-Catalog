@@ -112,6 +112,10 @@ def check_entry(path, entry, errors):
         return
     if not approved.get("version"):
         err("approved.version is missing")
+    build = approved.get("build")
+    if build is not None and (not isinstance(build, int)
+                              or isinstance(build, bool) or build < 0):
+        err("approved.build, when present, must be a non-negative integer")
     if not approved.get("assetURL"):
         err("approved.assetURL is missing")
     sha = approved.get("sha256")
