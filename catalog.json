@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:50:18Z",
+  "generatedAt": "2027-01-01T13:57:43Z",
   "plugins": [
     {
       "approved": {
@@ -40,7 +40,8 @@
       "status": "active",
       "trustTier": "self",
       "verifiedAt": "2027-01-01",
-      "latestSeen": null
+      "latestSeen": null,
+      "stars": 132
     },
     {
       "approved": {
@@ -87,7 +88,8 @@
       "dataPaths": [
         "LC-iOSNative"
       ],
-      "latestSeen": null
+      "latestSeen": null,
+      "stars": 32
     },
     {
       "approved": {
@@ -134,7 +136,8 @@
       "dataPaths": [
         "LC-SanHeYi"
       ],
-      "latestSeen": null
+      "latestSeen": null,
+      "stars": 40
     },
     {
       "approved": {
@@ -174,7 +177,8 @@
       "status": "active",
       "trustTier": "self",
       "verifiedAt": "2027-01-01",
-      "latestSeen": null
+      "latestSeen": null,
+      "stars": 43
     }
   ]
 }
