@@ -70,3 +70,22 @@ python3 scripts/build_catalog.py  # 生成 catalog.json / build catalog.json
 - Catalog data (`plugins/`, `catalog.json`): CC0 1.0, see `LICENSE-DATA`, so other clients can integrate freely.
 - Scripts and workflow (`scripts/`, `.github/`): MIT, see `LICENSE-CODE`.
 - These licenses cover **the catalog itself only** — not the listed plugins (each under its author's own terms, see the entry's `license` field) nor author-provided screenshots.
+
+## 版本标记规范 / Version marker convention
+
+dylib 没有 Info.plist，客户端无法从系统字段读版本号。建议收录作者在 dylib 内嵌固定格式的标记字符串，客户端扫描已装文件显示版本/构建号：
+
+A dylib has no Info.plist, so clients cannot read its version from system fields. Listed authors are encouraged to embed fixed-format marker strings in the dylib so clients can display the installed version/build by scanning the installed file:
+
+```
+LCPluginVersion=<version>   必填 / required, e.g. LCPluginVersion=2.0.0
+LCPluginBuild=<build>       可选 / optional, e.g. LCPluginBuild=92
+```
+
+- 标记必须是二进制中原样出现的纯文本字符串（确保不被优化/裁剪掉，如保留引用或 `used` 属性），版本以数字开头。
+- 客户端识别顺序：Mach-O `LC_UUID` 命中目录批准记录 → 显示批准版本；未命中但读到标记 → 显示标记版本（构建号与版本号不同时显示 `v版本 (build)`）；都没有 → 「本地安装 · 版本未知」。
+- 标记只作显示，不作更新判断依据：更新判断仍靠目录批准记录与客户端安装记录，防止伪造标记误导。
+
+- Markers must appear verbatim as plain-text strings in the binary (keep a reference or `used` attribute so they are not optimized away); the version starts with a digit.
+- Client recognition order: Mach-O `LC_UUID` matches the catalog's approved record → show the approved version; otherwise, if a marker is found → show the marker version (`v<version> (<build>)` when the build differs); otherwise → "Local install · unknown version".
+- Markers are display-only and never drive update decisions, which rely on the catalog's approved record and the client's install record, so a forged marker cannot mislead updates.
