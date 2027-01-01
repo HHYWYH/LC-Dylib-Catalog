@@ -177,6 +177,11 @@
       "minimum": 0,
       "type": "integer"
     },
+    "size": {
+      "description": "Approved asset size in bytes, machine-generated into catalog.json only; never hand-written in plugins/*.json",
+      "minimum": 1,
+      "type": "integer"
+    },
     "status": {
       "enum": [
         "active",

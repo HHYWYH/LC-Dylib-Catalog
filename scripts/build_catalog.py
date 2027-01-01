@@ -49,6 +49,27 @@ def fetch_stars(repo):
         return None
 
 
+def fetch_size(asset_url):
+    """Approved asset size in bytes via HEAD, or None.
+
+    Written into catalog.json only (like stars) so clients can
+    sort plugins by size; never written back to plugins/*.json.
+    """
+    if not asset_url:
+        return None
+    request = urllib.request.Request(
+        asset_url, method="HEAD",
+        headers={"User-Agent": "LC-Dylib-Catalog"})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as resp:
+            length = resp.headers.get("Content-Length")
+        size = int(length) if length else None
+        return size if size and size > 0 else None
+    except Exception as exc:  # size is cosmetic; never fail build
+        print(f"warning: size for {asset_url}: {exc}", file=sys.stderr)
+        return None
+
+
 def main():
     plugins = []
     for path in sorted(PLUGINS_DIR.glob("*.json")):
@@ -58,6 +79,9 @@ def main():
         stars = fetch_stars(entry.get("repo"))
         if stars is not None:
             entry["stars"] = stars
+        size = fetch_size((entry.get("approved") or {}).get("assetURL"))
+        if size is not None:
+            entry["size"] = size
         plugins.append(entry)
     catalog = {
         "schemaVersion": 1,

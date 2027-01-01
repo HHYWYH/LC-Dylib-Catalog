@@ -67,6 +67,11 @@ def check_entry(path, entry, errors):
         err("trustTier 'delayed-auto' is not available in phase 1 "
             "(signal sources not yet defined)")
 
+    size = entry.get("size")
+    if size is not None and (not isinstance(size, int)
+                             or isinstance(size, bool) or size <= 0):
+        err("size, when present, must be a positive integer (bytes)")
+
     install = entry.get("installName")
     if not isinstance(install, str) or "/" in install \
             or not install.endswith(".dylib") or install == ".dylib":
