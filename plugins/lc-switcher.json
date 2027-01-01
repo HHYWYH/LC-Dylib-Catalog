@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "lc-switcher",
+  "name": "LCSwitcher",
+  "author": "oilycn",
+  "repo": "oilycn/LCSwitcher",
+  "description": {
+    "zh": "旧式安装（全局根目录+宿主注入），只展示：应用切换器。与 LC-SanHeYi 冲突",
+    "en": "Legacy install (global root + host injection), display only: app switcher. Conflicts with LC-SanHeYi"
+  },
+  "category": "host-ui",
+  "placement": "global-inject",
+  "assetPattern": "LCSwitcher.dylib",
+  "installName": "LCSwitcher.dylib",
+  "license": "MIT",
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [],
+    "minIOS": "16.0"
+  },
+  "conflicts": [
+    "lc-sanheyi"
+  ],
+  "overlaps": [
+    "lc-advanced-background"
+  ],
+  "status": "display-only",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "approved": {
+    "version": "1.3.6",
+    "assetURL": "https://github.com/oilycn/LCSwitcher/releases/download/v1.3.6/LCSwitcher.dylib",
+    "sha256": "eace4b7bf4d94dced3a05c9269cca8256d6978cf0c9d220c3440c6692862175e",
+    "uuids": {
+      "arm64": "C6134F8BB75638A3A4C893677451299D"
+    },
+    "approvedAt": "2027-01-01"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "lc-update-checker",
+  "name": "LCUpdateChecker",
+  "author": "githubdulong",
+  "repo": "githubdulong/LCUpdateChecker",
+  "description": {
+    "zh": "旧式安装（Tweaks 根目录+宿主注入），只展示：应用更新检查、桌面宠物与全量备份",
+    "en": "Legacy install (Tweaks root + host injection), display only: update checks, desktop pet and full backup"
+  },
+  "category": "host-ui",
+  "placement": "global-inject",
+  "assetPattern": "LCUpdateChecker.dylib",
+  "installName": "LCUpdateChecker.dylib",
+  "license": "MIT",
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [],
+    "minIOS": "15.0"
+  },
+  "conflicts": [],
+  "overlaps": [
+    "sources-plus"
+  ],
+  "status": "display-only",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "approved": {
+    "version": "0.9.32",
+    "assetURL": "https://github.com/githubdulong/LCUpdateChecker/releases/download/v0.9.32/LCUpdateChecker.dylib",
+    "sha256": "617118ac42e655403ac7e93e5655dd527e1f879ce3ee0414c8723767129b58d3",
+    "uuids": {
+      "arm64": "7CAE7C78833D35D59E1E2FF86765FB49"
+    },
+    "approvedAt": "2027-01-01"
+  },
+  "dataPaths": [
+    "LCUpdateChecker"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "lc-floating-menu",
+  "name": "LCFloatingMenu 微珠",
+  "author": "dompling",
+  "repo": "dompling/LC-SS-widget-export",
+  "description": {
+    "zh": "悬浮微珠入口与小组件。官方推荐放置未确认，先只展示；与 LC-SanHeYi 三合一冲突",
+    "en": "Floating widget entry. Official placement unconfirmed, display only for now; conflicts with LC-SanHeYi"
+  },
+  "category": "host-ui",
+  "placement": "uiaddons",
+  "assetPattern": "LCFloatingMenu.dylib",
+  "installName": "LCFloatingMenu.dylib",
+  "license": "AGPL-3.0",
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [
+      "uiaddons"
+    ],
+    "minIOS": "16.0"
+  },
+  "conflicts": [
+    "lc-sanheyi"
+  ],
+  "overlaps": [
+    "lc-advanced-background"
+  ],
+  "status": "display-only",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "approved": {
+    "version": "1.0.52",
+    "assetURL": "https://github.com/dompling/LC-SS-widget-export/releases/download/1.0.52/LCFloatingMenu.dylib",
+    "sha256": "38301725a15f8fadb41f80159930c0886a4d8a0d1c362cb8c5fe5f724f8291e8",
+    "uuids": {
+      "arm64": "A67DBBC49B9631E5B9D2216BD2A4744E"
+    },
+    "approvedAt": "2027-01-01"
+  },
+  "dataPaths": [
+    "LCFloatingMenu"
+  ]
+}

@@ -13,11 +13,16 @@
   "author": "boshao1996",
   "category": "host-ui",
   "conflicts": [
-    "lc-iosnative"
+    "lc-iosnative",
+    "lc-floating-menu",
+    "lc-anime-theme",
+    "lc-grid-layout",
+    "lc-switcher",
+    "lc-app-updater"
   ],
   "description": {
-    "en": "Floating dock, source/update management and themed home screen in one. Conflicts with LC-iOSNative; also crashes alongside LCAppUpdater, LCFloatingMenu, LCAnimeTheme, LCGridLayout and LCSwitcher (not yet cataloged)",
-    "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一。与 LC-iOSNative 冲突；另与尚未收录的 LCAppUpdater、LCFloatingMenu、LCAnimeTheme、LCGridLayout、LCSwitcher 同装会崩，B 档录入后补冲突标记"
+    "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一。与 LC-iOSNative、LCFloatingMenu、LCAnimeTheme、LCGridLayout、LCSwitcher、LCAppUpdater 冲突，不能同装",
+    "en": "Floating dock, source/update management and themed home screen in one. Conflicts with LC-iOSNative, LCFloatingMenu, LCAnimeTheme, LCGridLayout, LCSwitcher and LCAppUpdater"
   },
   "id": "lc-sanheyi",
   "installName": "LC-SanHeYi.dylib",

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "lc-anime-theme",
+  "name": "LCAnimeTheme",
+  "author": "123huaiyy",
+  "repo": "123huaiyy/LCAnimeTheme",
+  "description": {
+    "zh": "二次元主题桌面，默认主题已内置，更多 .lctheme 主题包去 Release 自行导入。与 LC-SanHeYi 三合一冲突",
+    "en": "Anime themed home screen, default theme built in; extra .lctheme packs via Release. Conflicts with LC-SanHeYi"
+  },
+  "category": "host-ui",
+  "placement": "uiaddons",
+  "assetPattern": "LCAnimeTheme.dylib",
+  "installName": "LCAnimeTheme.dylib",
+  "license": "MIT",
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [
+      "uiaddons"
+    ],
+    "minIOS": "15.0"
+  },
+  "conflicts": [
+    "lc-sanheyi"
+  ],
+  "overlaps": [
+    "lc-iosnative"
+  ],
+  "status": "active",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "approved": {
+    "version": "1.4.5",
+    "assetURL": "https://github.com/123huaiyy/LCAnimeTheme/releases/download/v1.4.5/LCAnimeTheme.dylib",
+    "sha256": "59648b42399244594b60dcc4810ca44064a6d9d044843e223204f9400a4aaa89",
+    "uuids": {
+      "arm64": "7D412BFA6AEF3B32BD585DB37C5E3411"
+    },
+    "approvedAt": "2027-01-01"
+  }
+}

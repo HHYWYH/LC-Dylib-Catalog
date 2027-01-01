@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "lc-mod-hub",
+  "name": "LCModHub",
+  "author": "123huaiyy",
+  "repo": "123huaiyy/LCModHub",
+  "description": {
+    "zh": "游戏 Mod 工坊，涉及 Steam/N 网账号登录与 Mod 下载，登录前请自行评估",
+    "en": "Game mod workshop involving Steam/Nexus account login and mod downloads; assess before signing in"
+  },
+  "category": "host-ui",
+  "placement": "uiaddons",
+  "assetPattern": "LCModHub.dylib",
+  "installName": "LCModHub.dylib",
+  "license": null,
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [
+      "uiaddons"
+    ],
+    "minIOS": "15.0"
+  },
+  "conflicts": [],
+  "overlaps": [],
+  "status": "active",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "approved": {
+    "version": "1.6.4",
+    "assetURL": "https://github.com/123huaiyy/LCModHub/releases/download/v1.6.4/LCModHub.dylib",
+    "sha256": "5113b9876ca229cf6945a101c8891ec482e24e60cbb519df43d924add14728c3",
+    "uuids": {
+      "arm64": "D66A966733FA32BBAF1F372886F60111"
+    },
+    "approvedAt": "2027-01-01"
+  }
+}
