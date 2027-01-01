@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:17:52Z",
+  "generatedAt": "2027-01-01T17:19:37Z",
   "plugins": [
     {
       "approved": {
@@ -83,6 +83,7 @@
         "uuids": {
           "arm64": "7D412BFA6AEF3B32BD585DB37C5E3411"
         },
+        "publishedAt": "2026-12-31T07:31:01Z",
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
@@ -126,6 +127,7 @@
         "uuids": {
           "arm64": "C5E9639F430635B69B49D131A09C4A2C"
         },
+        "publishedAt": "2026-12-22T11:36:47Z",
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
@@ -171,6 +173,7 @@
         "uuids": {
           "arm64": "A67DBBC49B9631E5B9D2216BD2A4744E"
         },
+        "publishedAt": "2026-12-30T09:43:38Z",
         "approvedAt": "2027-01-01"
       },
       "dataPaths": [
@@ -217,6 +220,7 @@
         "uuids": {
           "arm64": "C8E447882548345089334FDC04D8C0FD"
         },
+        "publishedAt": "2026-11-29T09:59:32Z",
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
@@ -307,6 +311,7 @@
         "uuids": {
           "arm64": "D66A966733FA32BBAF1F372886F60111"
         },
+        "publishedAt": "2026-12-31T07:31:27Z",
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
@@ -404,6 +409,7 @@
         "uuids": {
           "arm64": "C6134F8BB75638A3A4C893677451299D"
         },
+        "publishedAt": "2026-12-10T04:18:24Z",
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
@@ -445,6 +451,7 @@
         "uuids": {
           "arm64": "7CAE7C78833D35D59E1E2FF86765FB49"
         },
+        "publishedAt": "2026-12-31T15:56:26Z",
         "approvedAt": "2027-01-01"
       },
       "dataPaths": [
