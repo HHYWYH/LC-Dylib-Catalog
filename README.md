@@ -1,12 +1,12 @@
 # LC-Dylib-Catalog
 
-LiveContainer dylib 精选目录：持续收录、审核、跟踪更新。AltGallery 之于 IPA 源，等于这个目录之于 LiveContainer dylib。
+LiveContainer dylib 精选目录：持续收录、核对来源与资产、跟踪更新。「精选」指收录范围，不构成对任何插件的安全或质量保证，是否安装请自行判断。AltGallery 之于 IPA 源，等于这个目录之于 LiveContainer dylib。
 
-A curated, reviewed, update-tracked catalog of LiveContainer dylibs — what AltGallery is to IPA sources, this catalog is to LiveContainer dylibs.
+A curated, update-tracked catalog of LiveContainer dylibs, with source and asset checks. "Curated" describes the listing scope only; it is not a safety or quality guarantee for any plugin — decide for yourself whether to install — what AltGallery is to IPA sources, this catalog is to LiveContainer dylibs.
 
-**只收录、不转存。** 所有 dylib 都从作者的上游 GitHub Release 直接下载，本仓库只保存元数据与人工批准记录（版本、下载地址、SHA-256、各架构 Mach-O `LC_UUID`）。客户端只提供已批准版本的下载并校验批准哈希。
+**只收录、不转存。** 所有 dylib 都从作者的上游 GitHub Release 直接下载，本仓库只保存元数据与人工维护的目录记录（版本、下载地址、SHA-256、各架构 Mach-O `LC_UUID`）。客户端只提供目录所列版本的下载并校验目录记录的哈希。
 
-**Catalog only, no rehosting.** Every dylib is downloaded directly from the author's upstream GitHub Release. This repo stores only metadata and human-approved records (version, asset URL, SHA-256, per-architecture Mach-O `LC_UUID`). Clients offer only the approved version and verify it against the approved hash.
+**Catalog only, no rehosting.** Every dylib is downloaded directly from the author's upstream GitHub Release. This repo stores only metadata and hand-maintained catalog records (version, asset URL, SHA-256, per-architecture Mach-O `LC_UUID`). Clients offer only the catalog-listed version and verify it against the catalog-recorded hash.
 
 ## 目录结构 / Layout
 
@@ -22,17 +22,17 @@ catalog.json               机器生成的合并目录（勿手改）/ generated
 
 Machine-generated data lives only in `catalog.json` and is never written back into `plugins/*.json`, so automated commits cannot conflict with human PRs.
 
-## 收录与批准 / Inclusion and approval
+## 收录与目录记录 / Inclusion and catalog records
 
-- 收录标准：有公开发布渠道（公开仓库 + Release 有 `.dylib` 资产）、安装位置（`placement`）可确认、近期有维护。没有公开发布渠道的不收。有公开 Release 但无源码的插件可以收录，标注 `sourceAvailable: false`，且永远是 `manual` 信任档。
-- 每个插件的 `approved` 是人工批准的版本，是客户端唯一提供下载的版本。新版本或同版本资产哈希变化时，先冻结/暂停该条目下载，经批准单（自动检查生成、维护者合并 PR）确认后才更新批准记录。已安装的副本不受冻结影响。
-- 审核是「来源与资产核对过」，不是「每个版本都真机测过」。条目明示作者、仓库与是否开源，用户自行判断。
-- 带 arm64e slice 的资产在校验时标红：arm64e 修补尚未真机验证，补测通过前不批准。
+- 收录标准：有公开发布渠道（公开仓库 + Release 有 `.dylib` 资产）、安装位置（`placement`）可确认、近期有维护。没有公开发布渠道的不收。有公开 Release 但无源码的插件可以收录，标注 `sourceAvailable: false`，且永远是 `manual` 档（更新需维护者逐条确认）。
+- 每个插件的 `approved` 字段是目录所列版本，是客户端唯一提供下载的版本。新版本或同版本资产哈希变化时，先冻结/暂停该条目下载，经维护者核对并合并 PR 更新记录后才恢复。已安装的副本不受冻结影响。
+- 目录记录是「来源与资产核对过」，不是「每个版本都真机测过」，不构成安全保证。条目明示作者、仓库与是否开源，用户自行判断。
+- 带 arm64e slice 的资产在校验时标红：arm64e 修补尚未真机验证，补测通过前不收录。
 
-- Inclusion requires a public release channel (public repo + `.dylib` release asset), a confirmable install `placement`, and recent maintenance. Plugins with a public release but no source may be listed with `sourceAvailable: false` and always stay in the `manual` trust tier.
-- Each entry's `approved` record is the human-approved version — the only one clients may download. A new upstream version or a same-version asset hash change freezes/pauses downloads for that entry until an approval PR (auto-generated checks, maintainer merges) updates the record. Already-installed copies are unaffected.
-- Review means "source and asset were checked", not "every version was device-tested". Author, repo, and source availability are shown for users to judge.
-- Assets containing an arm64e slice are flagged by validation: arm64e patching is not yet device-verified and such entries must not be approved until re-tested.
+- Inclusion requires a public release channel (public repo + `.dylib` release asset), a confirmable install `placement`, and recent maintenance. Plugins with a public release but no source may be listed with `sourceAvailable: false` and always stay in the `manual` tier (each update confirmed by the maintainer).
+- Each entry's `approved` field is the catalog-listed version — the only one clients may download. A new upstream version or a same-version asset hash change freezes/pauses downloads for that entry until the maintainer checks and merges a PR updating the record. Already-installed copies are unaffected.
+- Catalog records mean "source and asset were checked", not "every version was device-tested", and are not a safety guarantee. Author, repo, and source availability are shown for users to judge.
+- Assets containing an arm64e slice are flagged by validation: arm64e patching is not yet device-verified and such entries must not be listed until re-tested.
 
 ## 客户端接入 / Client integration
 
@@ -83,9 +83,9 @@ LCPluginBuild=<build>       可选 / optional, e.g. LCPluginBuild=92
 ```
 
 - 标记必须是二进制中原样出现的纯文本字符串（确保不被优化/裁剪掉，如保留引用或 `used` 属性），版本以数字开头。
-- 客户端识别顺序：Mach-O `LC_UUID` 命中目录批准记录 → 显示批准版本；未命中但读到标记 → 显示标记版本（构建号与版本号不同时显示 `v版本 (build)`）；都没有 → 「本地安装 · 版本未知」。
-- 标记只作显示，不作更新判断依据：更新判断仍靠目录批准记录与客户端安装记录，防止伪造标记误导。
+- 客户端识别顺序：Mach-O `LC_UUID` 命中目录记录 → 显示目录所列版本；未命中但读到标记 → 显示标记版本（构建号与版本号不同时显示 `v版本 (build)`）；都没有 → 「本地安装 · 版本未知」。
+- 标记只作显示，不作更新判断依据：更新判断仍靠目录记录与客户端安装记录，防止伪造标记误导。
 
 - Markers must appear verbatim as plain-text strings in the binary (keep a reference or `used` attribute so they are not optimized away); the version starts with a digit.
-- Client recognition order: Mach-O `LC_UUID` matches the catalog's approved record → show the approved version; otherwise, if a marker is found → show the marker version (`v<version> (<build>)` when the build differs); otherwise → "Local install · unknown version".
-- Markers are display-only and never drive update decisions, which rely on the catalog's approved record and the client's install record, so a forged marker cannot mislead updates.
+- Client recognition order: Mach-O `LC_UUID` matches the catalog record → show the catalog-listed version; otherwise, if a marker is found → show the marker version (`v<version> (<build>)` when the build differs); otherwise → "Local install · unknown version".
+- Markers are display-only and never drive update decisions, which rely on the catalog record and the client's install record, so a forged marker cannot mislead updates.
