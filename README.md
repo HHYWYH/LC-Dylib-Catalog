@@ -1,8 +1,8 @@
 # LC-Dylib-Catalog
 
-LiveContainer dylib 精选目录：持续收录、核对来源与资产、跟踪更新。「精选」指收录范围，不构成对任何插件的安全或质量保证，是否安装请自行判断。AltGallery 之于 IPA 源，等于这个目录之于 LiveContainer dylib。
+LiveContainer dylib 目录：收录条目、核对来源与资产、跟踪更新。收录与排序仅为公开数据的排布，不代表任何推荐，也不构成安全或质量保证，是否安装请自行判断。AltGallery 之于 IPA 源，等于这个目录之于 LiveContainer dylib。
 
-A curated, update-tracked catalog of LiveContainer dylibs, with source and asset checks. "Curated" describes the listing scope only; it is not a safety or quality guarantee for any plugin — decide for yourself whether to install — what AltGallery is to IPA sources, this catalog is to LiveContainer dylibs.
+An update-tracked catalog of LiveContainer dylibs, with source and asset checks. Listing and ordering are merely an arrangement of public data; they do not represent any recommendation or guarantee of safety or quality — decide for yourself whether to install — what AltGallery is to IPA sources, this catalog is to LiveContainer dylibs.
 
 **只收录、不转存。** 所有 dylib 都从作者的上游 GitHub Release 直接下载，本仓库只保存元数据与人工维护的目录记录（版本、下载地址、SHA-256、各架构 Mach-O `LC_UUID`）。客户端只提供目录所列版本的下载并校验目录记录的哈希。
 
