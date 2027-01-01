@@ -1,1 +1,46 @@
-{"approved":{"approvedAt":"2027-01-01","assetURL":"https://github.com/boshao1996/LC-iOSNative/releases/download/v1.5/LC-iOSNative_v1.5.dylib","publishedAt":"2026-12-31T10:16:46Z","sha256":"3565ac28e5aa66250a15d4806a5c32ee000a7d20a52a37adae6affe8d59d8149","uuids":{"arm64":"FF191C4AB4C13608A0406D12E6AE2FAF"},"version":"1.5"},"assetPattern":"LC-iOSNative_v{version}.dylib","author":"boshao1996","category":"host-ui","conflicts":["lc-sanheyi"],"description":{"en":"iOS-native style home screen, app sources and module management. Conflicts with LC-SanHeYi; do not install together","zh":"iOS 原生风桌面、软件源与模块管理。与 LC-SanHeYi 三合一冲突，不能同装"},"id":"lc-iosnative","installName":"LC-iOSNative.dylib","license":"AGPL-3.0","name":"LC-iOSNative","overlaps":["sources-plus"],"placement":"uiaddons","repo":"boshao1996/LC-iOSNative","requires":{"capabilities":["uiaddons"],"minIOS":"16.0"},"schemaVersion":1,"selfMade":false,"sourceAvailable":true,"status":"active","trustTier":"manual","verifiedAt":"2027-01-01"}
+{
+  "approved": {
+    "approvedAt": "2027-01-01",
+    "assetURL": "https://github.com/boshao1996/LC-iOSNative/releases/download/v1.5/LC-iOSNative_v1.5.dylib",
+    "publishedAt": "2026-12-31T10:16:46Z",
+    "sha256": "3565ac28e5aa66250a15d4806a5c32ee000a7d20a52a37adae6affe8d59d8149",
+    "uuids": {
+      "arm64": "FF191C4AB4C13608A0406D12E6AE2FAF"
+    },
+    "version": "1.5"
+  },
+  "assetPattern": "LC-iOSNative_v{version}.dylib",
+  "author": "boshao1996",
+  "category": "host-ui",
+  "conflicts": [
+    "lc-sanheyi"
+  ],
+  "description": {
+    "en": "iOS-native style home screen, app sources and module management. Conflicts with LC-SanHeYi; do not install together",
+    "zh": "iOS 原生风桌面、软件源与模块管理。与 LC-SanHeYi 三合一冲突，不能同装"
+  },
+  "id": "lc-iosnative",
+  "installName": "LC-iOSNative.dylib",
+  "license": "AGPL-3.0",
+  "name": "LC-iOSNative",
+  "overlaps": [
+    "sources-plus"
+  ],
+  "placement": "uiaddons",
+  "repo": "boshao1996/LC-iOSNative",
+  "requires": {
+    "capabilities": [
+      "uiaddons"
+    ],
+    "minIOS": "16.0"
+  },
+  "schemaVersion": 1,
+  "selfMade": false,
+  "sourceAvailable": true,
+  "status": "active",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-01",
+  "dataPaths": [
+    "LC-iOSNative"
+  ]
+}

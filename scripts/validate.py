@@ -10,6 +10,8 @@ Rules enforced (see README / design doc):
     device-verified, such entries must not be approved until re-tested
   - conflicts / overlaps reference existing catalog ids (and not self)
   - placement / status / trustTier enum values
+  - dataPaths (optional): Documents-relative, no "..", never
+    system folders (Tweaks/Applications/Data/...)
   - required fields and basic types (mirrors schema/plugin.schema.json)
 """
 import json
@@ -79,6 +81,25 @@ def check_entry(path, entry, errors):
             and entry.get("trustTier") != "manual":
         err("closed-source entries (sourceAvailable=false) must stay "
             "trustTier 'manual'")
+
+    data_paths = entry.get("dataPaths")
+    if data_paths is not None:
+        blocked = {"Tweaks", "Applications", "Data", "SideStore",
+                   "SideStoreTranslator", "LCOrbit", "PluginBackups",
+                   "PluginImport.log"}
+        if not isinstance(data_paths, list) or not data_paths:
+            err("dataPaths must be a non-empty array when present")
+        else:
+            for dp in data_paths:
+                parts = str(dp).split("/") if isinstance(dp, str) else []
+                if (not isinstance(dp, str) or not dp
+                        or dp.startswith("/")
+                        or any(part in ("", ".", "..") for part in parts)
+                        or parts[0] in blocked):
+                    err(f"dataPaths entry {dp!r} must be a "
+                        "Documents-relative path outside system folders")
+            if len(set(map(str, data_paths))) != len(data_paths):
+                err("dataPaths entries must be unique")
 
     approved = entry.get("approved")
     if not isinstance(approved, dict):
