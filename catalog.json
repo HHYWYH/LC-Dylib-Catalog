@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:03:02Z",
+  "generatedAt": "2027-01-01T14:38:15Z",
   "plugins": [
     {
       "approved": {
@@ -42,6 +42,181 @@
       "verifiedAt": "2027-01-01",
       "latestSeen": null,
       "stars": 132
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-anime-theme",
+      "name": "LCAnimeTheme",
+      "author": "123huaiyy",
+      "repo": "123huaiyy/LCAnimeTheme",
+      "description": {
+        "zh": "二次元主题桌面，默认主题已内置，更多 .lctheme 主题包去 Release 自行导入。与 LC-SanHeYi 三合一冲突",
+        "en": "Anime themed home screen, default theme built in; extra .lctheme packs via Release. Conflicts with LC-SanHeYi"
+      },
+      "category": "host-ui",
+      "placement": "uiaddons",
+      "assetPattern": "LCAnimeTheme.dylib",
+      "installName": "LCAnimeTheme.dylib",
+      "license": "MIT",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [
+          "uiaddons"
+        ],
+        "minIOS": "15.0"
+      },
+      "conflicts": [
+        "lc-sanheyi"
+      ],
+      "overlaps": [
+        "lc-iosnative"
+      ],
+      "status": "active",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "1.4.5",
+        "assetURL": "https://github.com/123huaiyy/LCAnimeTheme/releases/download/v1.4.5/LCAnimeTheme.dylib",
+        "sha256": "59648b42399244594b60dcc4810ca44064a6d9d044843e223204f9400a4aaa89",
+        "uuids": {
+          "arm64": "7D412BFA6AEF3B32BD585DB37C5E3411"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "latestSeen": null,
+      "stars": 90
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-app-updater",
+      "name": "LCAppUpdater",
+      "author": "RainHuih",
+      "repo": "RainHuih/LCAppUpdater",
+      "description": {
+        "zh": "旧式安装（全局 Tweaks+宿主注入），只展示：源与插件更新管理。资产无签名空间，手动模块页导入可能闪退；与 LC-SanHeYi 冲突",
+        "en": "Legacy install (global Tweaks + host injection), display only: source/tweak update management. Asset has no signature space; manual module import may crash; conflicts with LC-SanHeYi"
+      },
+      "category": "host-ui",
+      "placement": "global-inject",
+      "assetPattern": "LCAppUpdater.dylib",
+      "installName": "LCAppUpdater.dylib",
+      "license": "MIT",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [],
+        "minIOS": "15.0"
+      },
+      "conflicts": [
+        "lc-sanheyi"
+      ],
+      "overlaps": [
+        "sources-plus"
+      ],
+      "status": "display-only",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "2.0.1",
+        "assetURL": "https://github.com/RainHuih/LCAppUpdater/releases/download/v2.0.1/LCAppUpdater.dylib",
+        "sha256": "1b6a7664f054d00317e50738f4205cb0746acd80a9f2ffc43efab88cba426090",
+        "uuids": {
+          "arm64": "C5E9639F430635B69B49D131A09C4A2C"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "latestSeen": null,
+      "stars": 29
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-floating-menu",
+      "name": "LCFloatingMenu 微珠",
+      "author": "dompling",
+      "repo": "dompling/LC-SS-widget-export",
+      "description": {
+        "zh": "悬浮微珠入口与小组件。官方推荐放置未确认，先只展示；与 LC-SanHeYi 三合一冲突",
+        "en": "Floating widget entry. Official placement unconfirmed, display only for now; conflicts with LC-SanHeYi"
+      },
+      "category": "host-ui",
+      "placement": "uiaddons",
+      "assetPattern": "LCFloatingMenu.dylib",
+      "installName": "LCFloatingMenu.dylib",
+      "license": "AGPL-3.0",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [
+          "uiaddons"
+        ],
+        "minIOS": "16.0"
+      },
+      "conflicts": [
+        "lc-sanheyi"
+      ],
+      "overlaps": [
+        "lc-advanced-background"
+      ],
+      "status": "display-only",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "1.0.52",
+        "assetURL": "https://github.com/dompling/LC-SS-widget-export/releases/download/1.0.52/LCFloatingMenu.dylib",
+        "sha256": "38301725a15f8fadb41f80159930c0886a4d8a0d1c362cb8c5fe5f724f8291e8",
+        "uuids": {
+          "arm64": "A67DBBC49B9631E5B9D2216BD2A4744E"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "dataPaths": [
+        "LCFloatingMenu"
+      ],
+      "latestSeen": null,
+      "stars": 422
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-grid-layout",
+      "name": "LCGridLayout",
+      "author": "Kan9e",
+      "repo": "Kan9e/LCGridLayout",
+      "description": {
+        "zh": "旧式安装（全局根目录+宿主注入，需 LC 3.8.0+），只展示：网格桌面。全局仅一个条目时可能被跳过加载；与 LC-SanHeYi 冲突",
+        "en": "Legacy install (global root + host injection, LC 3.8.0+), display only: grid home screen. May be skipped when it is the only global entry; conflicts with LC-SanHeYi"
+      },
+      "category": "host-ui",
+      "placement": "global-inject",
+      "assetPattern": "LCGridLayout_v{version}.dylib",
+      "installName": "LCGridLayout.dylib",
+      "license": "AGPL-3.0",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [],
+        "minIOS": "15.0"
+      },
+      "conflicts": [
+        "lc-sanheyi"
+      ],
+      "overlaps": [
+        "lc-iosnative"
+      ],
+      "status": "display-only",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "0.0.6",
+        "assetURL": "https://github.com/Kan9e/LCGridLayout/releases/download/v0.0.6/LCGridLayout_v0.0.6.dylib",
+        "sha256": "7a0f9b9f3395ced2da7013f25861f65a39737a4a958138d2108e9985cfcaa454",
+        "uuids": {
+          "arm64": "C8E447882548345089334FDC04D8C0FD"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "latestSeen": null,
+      "stars": 149
     },
     {
       "approved": {
@@ -92,6 +267,46 @@
       "stars": 32
     },
     {
+      "schemaVersion": 1,
+      "id": "lc-mod-hub",
+      "name": "LCModHub",
+      "author": "123huaiyy",
+      "repo": "123huaiyy/LCModHub",
+      "description": {
+        "zh": "游戏 Mod 工坊，涉及 Steam/N 网账号登录与 Mod 下载，登录前请自行评估",
+        "en": "Game mod workshop involving Steam/Nexus account login and mod downloads; assess before signing in"
+      },
+      "category": "host-ui",
+      "placement": "uiaddons",
+      "assetPattern": "LCModHub.dylib",
+      "installName": "LCModHub.dylib",
+      "license": null,
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [
+          "uiaddons"
+        ],
+        "minIOS": "15.0"
+      },
+      "conflicts": [],
+      "overlaps": [],
+      "status": "active",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "1.6.4",
+        "assetURL": "https://github.com/123huaiyy/LCModHub/releases/download/v1.6.4/LCModHub.dylib",
+        "sha256": "5113b9876ca229cf6945a101c8891ec482e24e60cbb519df43d924add14728c3",
+        "uuids": {
+          "arm64": "D66A966733FA32BBAF1F372886F60111"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "latestSeen": null,
+      "stars": 25
+    },
+    {
       "approved": {
         "approvedAt": "2027-01-01",
         "assetURL": "https://github.com/boshao1996/LC-SanHeYi/releases/download/v3.6/LC-SanHeYi_v3.6.dylib",
@@ -106,11 +321,16 @@
       "author": "boshao1996",
       "category": "host-ui",
       "conflicts": [
-        "lc-iosnative"
+        "lc-iosnative",
+        "lc-floating-menu",
+        "lc-anime-theme",
+        "lc-grid-layout",
+        "lc-switcher",
+        "lc-app-updater"
       ],
       "description": {
-        "en": "Floating dock, source/update management and themed home screen in one. Conflicts with LC-iOSNative; also crashes alongside LCAppUpdater, LCFloatingMenu, LCAnimeTheme, LCGridLayout and LCSwitcher (not yet cataloged)",
-        "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一。与 LC-iOSNative 冲突；另与尚未收录的 LCAppUpdater、LCFloatingMenu、LCAnimeTheme、LCGridLayout、LCSwitcher 同装会崩，B 档录入后补冲突标记"
+        "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一。与 LC-iOSNative、LCFloatingMenu、LCAnimeTheme、LCGridLayout、LCSwitcher、LCAppUpdater 冲突，不能同装",
+        "en": "Floating dock, source/update management and themed home screen in one. Conflicts with LC-iOSNative, LCFloatingMenu, LCAnimeTheme, LCGridLayout, LCSwitcher and LCAppUpdater"
       },
       "id": "lc-sanheyi",
       "installName": "LC-SanHeYi.dylib",
@@ -137,7 +357,92 @@
         "LC-SanHeYi"
       ],
       "latestSeen": null,
-      "stars": 40
+      "stars": 41
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-switcher",
+      "name": "LCSwitcher",
+      "author": "oilycn",
+      "repo": "oilycn/LCSwitcher",
+      "description": {
+        "zh": "旧式安装（全局根目录+宿主注入），只展示：应用切换器。与 LC-SanHeYi 冲突",
+        "en": "Legacy install (global root + host injection), display only: app switcher. Conflicts with LC-SanHeYi"
+      },
+      "category": "host-ui",
+      "placement": "global-inject",
+      "assetPattern": "LCSwitcher.dylib",
+      "installName": "LCSwitcher.dylib",
+      "license": "MIT",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [],
+        "minIOS": "16.0"
+      },
+      "conflicts": [
+        "lc-sanheyi"
+      ],
+      "overlaps": [
+        "lc-advanced-background"
+      ],
+      "status": "display-only",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "1.3.6",
+        "assetURL": "https://github.com/oilycn/LCSwitcher/releases/download/v1.3.6/LCSwitcher.dylib",
+        "sha256": "eace4b7bf4d94dced3a05c9269cca8256d6978cf0c9d220c3440c6692862175e",
+        "uuids": {
+          "arm64": "C6134F8BB75638A3A4C893677451299D"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "latestSeen": null,
+      "stars": 58
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lc-update-checker",
+      "name": "LCUpdateChecker",
+      "author": "githubdulong",
+      "repo": "githubdulong/LCUpdateChecker",
+      "description": {
+        "zh": "旧式安装（Tweaks 根目录+宿主注入），只展示：应用更新检查、桌面宠物与全量备份",
+        "en": "Legacy install (Tweaks root + host injection), display only: update checks, desktop pet and full backup"
+      },
+      "category": "host-ui",
+      "placement": "global-inject",
+      "assetPattern": "LCUpdateChecker.dylib",
+      "installName": "LCUpdateChecker.dylib",
+      "license": "MIT",
+      "sourceAvailable": true,
+      "selfMade": false,
+      "requires": {
+        "capabilities": [],
+        "minIOS": "15.0"
+      },
+      "conflicts": [],
+      "overlaps": [
+        "sources-plus"
+      ],
+      "status": "display-only",
+      "trustTier": "manual",
+      "verifiedAt": "2027-01-01",
+      "approved": {
+        "version": "0.9.32",
+        "assetURL": "https://github.com/githubdulong/LCUpdateChecker/releases/download/v0.9.32/LCUpdateChecker.dylib",
+        "sha256": "617118ac42e655403ac7e93e5655dd527e1f879ce3ee0414c8723767129b58d3",
+        "uuids": {
+          "arm64": "7CAE7C78833D35D59E1E2FF86765FB49"
+        },
+        "approvedAt": "2027-01-01"
+      },
+      "dataPaths": [
+        "LCUpdateChecker"
+      ],
+      "latestSeen": null,
+      "stars": 187
     },
     {
       "approved": {
