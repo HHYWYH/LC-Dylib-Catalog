@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:38:15Z",
+  "generatedAt": "2027-01-01T15:34:44Z",
   "plugins": [
     {
       "approved": {
@@ -41,7 +41,8 @@
       "trustTier": "self",
       "verifiedAt": "2027-01-01",
       "latestSeen": null,
-      "stars": 132
+      "stars": 132,
+      "size": 654456
     },
     {
       "schemaVersion": 1,
@@ -85,7 +86,8 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 90
+      "stars": 90,
+      "size": 1476160
     },
     {
       "schemaVersion": 1,
@@ -127,7 +129,8 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 29
+      "stars": 29,
+      "size": 3385808
     },
     {
       "schemaVersion": 1,
@@ -174,7 +177,8 @@
         "LCFloatingMenu"
       ],
       "latestSeen": null,
-      "stars": 422
+      "stars": 422,
+      "size": 1661872
     },
     {
       "schemaVersion": 1,
@@ -216,7 +220,8 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 149
+      "stars": 149,
+      "size": 459632
     },
     {
       "approved": {
@@ -264,7 +269,8 @@
         "LC-iOSNative"
       ],
       "latestSeen": null,
-      "stars": 32
+      "stars": 32,
+      "size": 1863648
     },
     {
       "schemaVersion": 1,
@@ -304,7 +310,8 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 25
+      "stars": 25,
+      "size": 1944016
     },
     {
       "approved": {
@@ -357,7 +364,8 @@
         "LC-SanHeYi"
       ],
       "latestSeen": null,
-      "stars": 41
+      "stars": 41,
+      "size": 2810448
     },
     {
       "schemaVersion": 1,
@@ -399,7 +407,8 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 58
+      "stars": 58,
+      "size": 300704
     },
     {
       "schemaVersion": 1,
@@ -442,7 +451,8 @@
         "LCUpdateChecker"
       ],
       "latestSeen": null,
-      "stars": 187
+      "stars": 187,
+      "size": 1518416
     },
     {
       "approved": {
@@ -483,7 +493,8 @@
       "trustTier": "self",
       "verifiedAt": "2027-01-01",
       "latestSeen": null,
-      "stars": 43
+      "stars": 43,
+      "size": 3414928
     }
   ]
 }
