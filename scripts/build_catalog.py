@@ -12,7 +12,9 @@ from the human-approved "approved" record. Phase 1 does not fetch
 upstream at all and emits latestSeen as null.
 """
 import json
+import os
 import sys
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,12 +23,41 @@ PLUGINS_DIR = ROOT / "plugins"
 OUTPUT = ROOT / "catalog.json"
 
 
+def fetch_stars(repo):
+    """stargazers_count for owner/repo, or None on any failure.
+
+    Uses GITHUB_TOKEN when present (Actions provides one via the
+    workflow env; 1000 req/hour) so clients never spend their own
+    unauthenticated quota on plugin stars.
+    """
+    if not repo or "/" not in repo:
+        return None
+    request = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}",
+        headers={"Accept": "application/vnd.github+json",
+                 "User-Agent": "LC-Dylib-Catalog"})
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(request, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        count = data.get("stargazers_count")
+        return count if isinstance(count, int) and count >= 0 else None
+    except Exception as exc:  # stars are cosmetic; never fail build
+        print(f"warning: stars for {repo}: {exc}", file=sys.stderr)
+        return None
+
+
 def main():
     plugins = []
     for path in sorted(PLUGINS_DIR.glob("*.json")):
         entry = json.loads(path.read_text(encoding="utf-8"))
         entry = dict(entry)
         entry["latestSeen"] = None  # TODO: upstream tracking, phase 2
+        stars = fetch_stars(entry.get("repo"))
+        if stars is not None:
+            entry["stars"] = stars
         plugins.append(entry)
     catalog = {
         "schemaVersion": 1,

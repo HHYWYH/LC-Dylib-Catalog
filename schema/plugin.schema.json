@@ -66,6 +66,15 @@
       },
       "type": "array"
     },
+    "dataPaths": {
+      "description": "Documents-relative data folders/files the plugin creates; clients delete them after uninstall + restart. Relative paths only, never system folders (Tweaks/Applications/Data/...). Only declare paths verified from source or device.",
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
     "description": {
       "additionalProperties": false,
       "properties": {
@@ -163,6 +172,11 @@
     "sourceAvailable": {
       "type": "boolean"
     },
+    "stars": {
+      "description": "GitHub star count, machine-generated into catalog.json only; never hand-written in plugins/*.json",
+      "minimum": 0,
+      "type": "integer"
+    },
     "status": {
       "enum": [
         "active",
@@ -207,15 +221,6 @@
     "verifiedAt": {
       "format": "date",
       "type": "string"
-    },
-    "dataPaths": {
-      "description": "Documents-relative data folders/files the plugin creates; clients delete them after uninstall + restart. Relative paths only, never system folders (Tweaks/Applications/Data/...). Only declare paths verified from source or device.",
-      "items": {
-        "minLength": 1,
-        "type": "string"
-      },
-      "type": "array",
-      "uniqueItems": true
     }
   },
   "required": [
