@@ -1,1 +1,39 @@
-{"approved":{"approvedAt":"2027-01-02","assetURL":"https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.0/LCSourcesPlus.dylib","publishedAt":"2027-01-01T16:09:05Z","sha256":"d09d947325dc58b612a89d6b629846d748a17c3a0cce52d2bae0f32ca5a5cb6c","uuids":{"arm64":"C9B35766E05639A4874C16DCB5422B03"},"version":"2.1.0"},"assetPattern":"LCSourcesPlus.dylib","author":"HHYWYH","category":"host-ui","conflicts":[],"description":{"en":"Browse AltStore sources, update reminders and one-tap install; host of the plugin catalog tab","zh":"AltStore 源浏览、更新提醒与一键安装，LiveContainer 插件分类的宿主"},"id":"sources-plus","installName":"LCSourcesPlus.dylib","license":null,"name":"源+ Sources+","overlaps":[],"placement":"uiaddons","repo":"HHYWYH/LC-SourcesPlus","requires":{"capabilities":["uiaddons"],"minIOS":"16.0"},"schemaVersion":1,"selfMade":true,"sourceAvailable":true,"status":"active","trustTier":"self","verifiedAt":"2027-01-02"}
+{
+  "approved": {
+    "approvedAt": "2027-01-02",
+    "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.0/LCSourcesPlus.dylib",
+    "publishedAt": "2027-01-01T16:30:40Z",
+    "sha256": "c64d507b547a7dab4450674694cf42f93eb6fc61bb2c98849a4baa0370549ccc",
+    "uuids": {
+      "arm64": "36369CEBBD6F36D19959532A83A05B44"
+    },
+    "version": "2.1.0"
+  },
+  "assetPattern": "LCSourcesPlus.dylib",
+  "author": "HHYWYH",
+  "category": "host-ui",
+  "conflicts": [],
+  "description": {
+    "en": "Browse AltStore sources, update reminders and one-tap install; host of the plugin catalog tab",
+    "zh": "AltStore 源浏览、更新提醒与一键安装，LiveContainer 插件分类的宿主"
+  },
+  "id": "sources-plus",
+  "installName": "LCSourcesPlus.dylib",
+  "license": null,
+  "name": "源+ Sources+",
+  "overlaps": [],
+  "placement": "uiaddons",
+  "repo": "HHYWYH/LC-SourcesPlus",
+  "requires": {
+    "capabilities": [
+      "uiaddons"
+    ],
+    "minIOS": "16.0"
+  },
+  "schemaVersion": 1,
+  "selfMade": true,
+  "sourceAvailable": true,
+  "status": "active",
+  "trustTier": "self",
+  "verifiedAt": "2027-01-02"
+}
