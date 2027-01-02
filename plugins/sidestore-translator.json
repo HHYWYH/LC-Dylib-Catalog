@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "sidestore-translator",
+  "name": {
+    "zh": "SideStore 汉化",
+    "en": "SideStore Translator"
+  },
+  "author": "dompling",
+  "repo": "dompling/LC-SS-widget-export",
+  "description": {
+    "zh": "SideStore 界面中文翻译",
+    "en": "Chinese translation for the SideStore interface"
+  },
+  "category": "host-ui",
+  "placement": "global-inject",
+  "assetPattern": "SideStoreTranslator.dylib",
+  "installName": "SideStoreTranslator.dylib",
+  "license": "AGPL-3.0",
+  "sourceAvailable": true,
+  "selfMade": false,
+  "requires": {
+    "capabilities": [],
+    "minIOS": "15.0"
+  },
+  "conflicts": [],
+  "overlaps": [],
+  "status": "display-only",
+  "trustTier": "manual",
+  "verifiedAt": "2027-01-02",
+  "approved": {
+    "version": "2026.11.16",
+    "assetURL": "https://github.com/dompling/LC-SS-widget-export/releases/download/sidestore-translator-settings-20261116-163605/SideStoreTranslator.dylib",
+    "sha256": "fb101c56f68be61afeb63d5591552adc9a1e721a9d8d6490199306b5990f290b",
+    "uuids": {
+      "arm64": "22275D5BD57637C4AE012907B15729C7"
+    },
+    "publishedAt": "2026-11-16T16:36:06Z",
+    "approvedAt": "2027-01-02"
+  }
+}
