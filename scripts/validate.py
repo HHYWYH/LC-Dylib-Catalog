@@ -57,6 +57,15 @@ def check_entry(path, entry, errors):
     elif pid != path.stem:
         err(f"id '{pid}' does not match file name '{path.stem}.json'")
 
+    name = entry.get("name")
+    if isinstance(name, dict):
+        if set(name) - {"zh", "en"} or not any(
+                isinstance(name.get(k), str) and name[k]
+                for k in ("zh", "en")):
+            err("name object must have non-empty zh and/or en")
+    elif not (isinstance(name, str) and name):
+        err("name must be a non-empty string or {zh, en} object")
+
     if entry.get("placement") not in PLACEMENTS:
         err(f"placement {entry.get('placement')!r} not in {sorted(PLACEMENTS)}")
     if entry.get("status") not in STATUSES:

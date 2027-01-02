@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-switcher",
-  "name": "LCSwitcher",
+  "name": {"zh": "LCSwitcher", "en": "LCSwitcher"},
   "author": "oilycn",
   "repo": "oilycn/LCSwitcher",
   "description": {

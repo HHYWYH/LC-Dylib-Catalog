@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-app-updater",
-  "name": "LCAppUpdater",
+  "name": {"zh": "LCAppUpdater", "en": "LCAppUpdater"},
   "author": "RainHuih",
   "repo": "RainHuih/LCAppUpdater",
   "description": {

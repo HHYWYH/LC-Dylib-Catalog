@@ -27,7 +27,7 @@
   "id": "lc-sanheyi",
   "installName": "LC-SanHeYi.dylib",
   "license": "AGPL-3.0",
-  "name": "LC-SanHeYi 三合一",
+  "name": {"zh": "LC-SanHeYi 三合一", "en": "LC-SanHeYi"},
   "overlaps": [
     "sources-plus"
   ],

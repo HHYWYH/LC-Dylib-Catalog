@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-floating-menu",
-  "name": "LCFloatingMenu 微珠",
+  "name": {"zh": "LCFloatingMenu 微珠", "en": "LCFloatingMenu"},
   "author": "dompling",
   "repo": "dompling/LC-SS-widget-export",
   "description": {

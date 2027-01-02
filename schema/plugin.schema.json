@@ -119,8 +119,39 @@
       ]
     },
     "name": {
-      "minLength": 1,
-      "type": "string"
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "zh": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "anyOf": [
+            {
+              "required": [
+                "zh"
+              ]
+            },
+            {
+              "required": [
+                "en"
+              ]
+            }
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "Localized display name {zh, en}; plain string accepted for old entries"
     },
     "overlaps": {
       "description": "Functional overlap: catalog ids, prompt only",

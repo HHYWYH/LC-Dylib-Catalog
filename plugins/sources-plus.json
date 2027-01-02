@@ -21,7 +21,7 @@
   "id": "sources-plus",
   "installName": "LCSourcesPlus.dylib",
   "license": "MIT",
-  "name": "源+",
+  "name": {"zh": "源+", "en": "Sources+"},
   "overlaps": [],
   "placement": "uiaddons",
   "repo": "HHYWYH/LC-SourcesPlus",

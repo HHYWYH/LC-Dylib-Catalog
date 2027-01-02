@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-grid-layout",
-  "name": "LCGridLayout",
+  "name": {"zh": "LCGridLayout", "en": "LCGridLayout"},
   "author": "Kan9e",
   "repo": "Kan9e/LCGridLayout",
   "description": {

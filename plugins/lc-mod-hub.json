@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-mod-hub",
-  "name": "LCModHub",
+  "name": {"zh": "LCModHub", "en": "LCModHub"},
   "author": "123huaiyy",
   "repo": "123huaiyy/LCModHub",
   "description": {

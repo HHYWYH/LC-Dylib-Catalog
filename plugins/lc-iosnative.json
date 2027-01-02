@@ -22,7 +22,7 @@
   "id": "lc-iosnative",
   "installName": "LC-iOSNative.dylib",
   "license": "AGPL-3.0",
-  "name": "LC-iOSNative",
+  "name": {"zh": "LC-iOSNative", "en": "LC-iOSNative"},
   "overlaps": [
     "sources-plus"
   ],

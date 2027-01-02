@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-update-checker",
-  "name": "LCUpdateChecker",
+  "name": {"zh": "LCUpdateChecker", "en": "LCUpdateChecker"},
   "author": "githubdulong",
   "repo": "githubdulong/LCUpdateChecker",
   "description": {

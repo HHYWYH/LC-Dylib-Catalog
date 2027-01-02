@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lc-anime-theme",
-  "name": "LCAnimeTheme",
+  "name": {"zh": "LCAnimeTheme", "en": "LCAnimeTheme"},
   "author": "123huaiyy",
   "repo": "123huaiyy/LCAnimeTheme",
   "description": {
