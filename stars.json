@@ -1,1 +1,622 @@
-{"generatedAt": null, "source": "https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json", "apps": {}}
+{
+ "generatedAt": "2027-01-02T09:58:27Z",
+ "source": "https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json",
+ "apps": {
+  "MikeMichael225.qBitControl": {
+   "stars": 436,
+   "repoURL": "https://github.com/Michael-128/qBitControl"
+  },
+  "ani.aayush262.dartotsu": {
+   "stars": 617,
+   "repoURL": "https://github.com/aayush2622/Dartotsu"
+  },
+  "ani.baka": {
+   "stars": 807,
+   "repoURL": "https://github.com/AniBakaBaka/AniBaka"
+  },
+  "app.aidoku.Aidoku": {
+   "stars": 4997,
+   "repoURL": "https://github.com/Aidoku/Aidoku"
+  },
+  "app.altriayu.jellume": {
+   "stars": 175,
+   "repoURL": "https://github.com/eater-altria/Jellume"
+  },
+  "app.anich": {
+   "stars": 9816,
+   "repoURL": "https://github.com/Sle2p/AniCh"
+  },
+  "app.asxw.s001.ios": {
+   "stars": 144,
+   "repoURL": "https://github.com/AsrielXuwu/swift-c001apk"
+  },
+  "app.ehpanda": {
+   "stars": 4146,
+   "repoURL": "https://github.com/EhPanda-Team/EhPanda"
+  },
+  "app.fathom.emulator": {
+   "stars": 30,
+   "repoURL": "https://github.com/Leviidev/Fathom"
+  },
+  "app.lightnovel.shelf": {
+   "stars": 280,
+   "repoURL": "https://github.com/LightNovelShelf/Flutter"
+  },
+  "app.local.iPadn": {
+   "stars": 4844,
+   "repoURL": "https://github.com/mengangs/ipadn"
+  },
+  "app.polaris.ios": {
+   "stars": 92,
+   "repoURL": "https://github.com/capbeard/polaris"
+  },
+  "app.scenebox.SceneBox": {
+   "stars": 138,
+   "repoURL": "https://github.com/donbytyqi/scenebox"
+  },
+  "com.SideStore.SideStore": {
+   "stars": 8515,
+   "repoURL": "https://github.com/SideStore/SideStore"
+  },
+  "com.ahmedbafkir.dlipa": {
+   "stars": 1090,
+   "repoURL": "https://github.com/AhmedBafkir/DLiPA"
+  },
+  "com.aigch.OpenParsec": {
+   "stars": 984,
+   "repoURL": "https://github.com/NearFrame/OpenParsec"
+  },
+  "com.altman.moviepilot": {
+   "stars": 458,
+   "repoURL": "https://github.com/singleton-altman/MoviePilotLite"
+  },
+  "com.antunes.app": {
+   "stars": 220,
+   "repoURL": "https://github.com/Anyu1014/Antunes"
+  },
+  "com.aoshuang.manicemu": {
+   "stars": 748,
+   "repoURL": "https://github.com/Manic-EMU/ManicEMU"
+  },
+  "com.armsx2.ios": {
+   "stars": 3047,
+   "repoURL": "https://github.com/ARMSX2/ARMSX2"
+  },
+  "com.atebits.Tweetie2": {
+   "stars": 2408,
+   "repoURL": "https://github.com/NeoFreeBird/app"
+  },
+  "com.beans.app": {
+   "stars": 504,
+   "repoURL": "https://github.com/XIaodou0416/Beans-Music"
+  },
+  "com.carcanvas.wq": {
+   "stars": 143,
+   "repoURL": "https://github.com/LinkPass888/CarCanvas"
+  },
+  "com.chrismack.locus": {
+   "stars": 878,
+   "repoURL": "https://github.com/ChrisMack32/Locus"
+  },
+  "com.christianselig.Apollo": {
+   "stars": 1689,
+   "repoURL": "https://github.com/Apollo-Reborn/Apollo-Reborn"
+  },
+  "com.coolapk.desktop": {
+   "stars": 718,
+   "repoURL": "https://github.com/coolapk-desktop/coolapk-desktop"
+  },
+  "com.dddevid.musly": {
+   "stars": 612,
+   "repoURL": "https://github.com/dddevid/Musly"
+  },
+  "com.dtl21.Recon-Bolt": {
+   "stars": 9,
+   "repoURL": "https://github.com/TMaume/Recon-Bolt-Revived"
+  },
+  "com.duke486.pixez.ipad": {
+   "stars": 93,
+   "repoURL": "https://github.com/Duke486/PixAP"
+  },
+  "com.ephone.app": {
+   "stars": 52,
+   "repoURL": "https://github.com/ePhone-ios/ePhone"
+  },
+  "com.epiboly.legado": {
+   "stars": 586,
+   "repoURL": "https://github.com/Aminark/legado-ios"
+  },
+  "com.example.HermesEnabler": {
+   "stars": 3068,
+   "repoURL": "https://github.com/pookjw/HermesEnabler"
+  },
+  "com.example.kazumi": {
+   "stars": 47506,
+   "repoURL": "https://github.com/Predidit/Kazumi"
+  },
+  "com.example.pilinara": {
+   "stars": 1684,
+   "repoURL": "https://github.com/Starfallan/PiliNara"
+  },
+  "com.example.piliplus": {
+   "stars": 23093,
+   "repoURL": "https://github.com/bggRGjQaUbCoE/PiliPlus"
+  },
+  "com.g8row.photosbackup": {
+   "stars": 274,
+   "repoURL": "https://github.com/g8row/PhotosBackup"
+  },
+  "com.github.cyrilpeng.veneranext": {
+   "stars": 3192,
+   "repoURL": "https://github.com/CyrilPeng/Venera-Next"
+  },
+  "com.google.ios.youtube": {
+   "stars": 1348,
+   "repoURL": "https://github.com/mrdrvt99/YouProEXTRA"
+  },
+  "com.hammerandchisel.discord": {
+   "stars": 200,
+   "repoURL": "https://github.com/marioparaschiv/unbound"
+  },
+  "com.hanlinzhou.SameDeviceCarPlayPoC": {
+   "stars": 2026,
+   "repoURL": "https://github.com/xmz28/CarWithin"
+  },
+  "com.hghubx.app": {
+   "stars": 7744,
+   "repoURL": "https://github.com/zxsos/HGhubX"
+  },
+  "com.huami.awe": {
+   "stars": 215,
+   "repoURL": "https://github.com/huami1314/Awe"
+  },
+  "com.huami.facet": {
+   "stars": 2303,
+   "repoURL": "https://github.com/huami1314/Facet"
+  },
+  "com.huami.gestultx": {
+   "stars": 11861,
+   "repoURL": "https://github.com/huami1314/GestaltX"
+  },
+  "com.huamurui.ZhihuMinusMinus": {
+   "stars": 904,
+   "repoURL": "https://github.com/huamurui/zhihu-minus-minus"
+  },
+  "com.husk.app": {
+   "stars": 3966,
+   "repoURL": "https://github.com/Leviidev/Husk"
+  },
+  "com.iky.dsmgr": {
+   "stars": 3,
+   "repoURL": "https://github.com/kuroyukihime0/DSMgr"
+  },
+  "com.imxieyi.andarium": {
+   "stars": 4139,
+   "repoURL": "https://github.com/imxieyi/Kernarium"
+  },
+  "com.ipaside.escapeos": {
+   "stars": 149,
+   "repoURL": "https://github.com/pwnapplehat/EscapeOS"
+  },
+  "com.ireloc.ios": {
+   "stars": 1714,
+   "repoURL": "https://github.com/copymuse/iReloc"
+  },
+  "com.ishtiaqsyed.StatsForIOS": {
+   "stars": 1,
+   "repoURL": "https://github.com/ishtiaq156/stats"
+  },
+  "com.jbdotparty.Erosion": {
+   "stars": 4060,
+   "repoURL": "https://github.com/Kianuni/Erosion-CN"
+  },
+  "com.jeetraj.tdrive": {
+   "stars": 18,
+   "repoURL": "https://github.com/ndgthuan/tdrive"
+  },
+  "com.jerkgram.ios": {
+   "stars": 21,
+   "repoURL": "https://github.com/jerkgram/Jerkgram-iOS"
+  },
+  "com.kaichuan.bilifast": {
+   "stars": 40,
+   "repoURL": "https://github.com/KaiC5504/BiliFast"
+  },
+  "com.kdt.livecontainer": {
+   "stars": 16338,
+   "repoURL": "https://github.com/LiveContainer/LiveContainer"
+  },
+  "com.kianuni.Camlo": {
+   "stars": 528,
+   "repoURL": "https://github.com/Kianuni/Camlo"
+  },
+  "com.kuschqin.madeira.steamui": {
+   "stars": 627,
+   "repoURL": "https://github.com/kuscholar/iDeck"
+  },
+  "com.kyumin.Music.Luma": {
+   "stars": 20,
+   "repoURL": "https://github.com/GimGyumin/Luma-Music"
+  },
+  "com.ligg.animeflow": {
+   "stars": 946,
+   "repoURL": "https://github.com/openAnimeFlow/AnimeFlow"
+  },
+  "com.linkpass.kazumi": {
+   "stars": 81,
+   "repoURL": "https://github.com/LinkPass888/Kazumi-Swift"
+  },
+  "com.linkpass888.airbeep": {
+   "stars": 1620,
+   "repoURL": "https://github.com/LinkPass888/AirBeep"
+  },
+  "com.liuliuya.PiliNative": {
+   "stars": 685,
+   "repoURL": "https://github.com/liuliuya2333/LiLite"
+  },
+  "com.llayerlinux.LSX4RuntimeProbe": {
+   "stars": 83,
+   "repoURL": "https://github.com/lpfoj/lsx4"
+  },
+  "com.local.STV": {
+   "stars": 1329,
+   "repoURL": "https://github.com/my-name-is-alan/iDuanJu"
+  },
+  "com.lollipopkit.toolbox": {
+   "stars": 9530,
+   "repoURL": "https://github.com/lollipopkit/ServerBox"
+  },
+  "com.macxk.KMusic": {
+   "stars": 483,
+   "repoURL": "https://github.com/Mac-XK/KMusic"
+  },
+  "com.mafty.dukex": {
+   "stars": 155,
+   "repoURL": "https://github.com/MaftyManicEMU/DukeX"
+  },
+  "com.mak5er.aircard": {
+   "stars": 2215,
+   "repoURL": "https://github.com/Mak5er/AirCard-iOS"
+  },
+  "com.makr.orchard": {
+   "stars": 188,
+   "repoURL": "https://github.com/MakrSas/orchard-ios"
+  },
+  "com.maskarauder.micdrop": {
+   "stars": 13,
+   "repoURL": "https://github.com/maskarauder/MicDrop"
+  },
+  "com.mcxen.ZFeed": {
+   "stars": 1,
+   "repoURL": "https://github.com/mcxen/ZFeed"
+  },
+  "com.md3music.md3music": {
+   "stars": 41,
+   "repoURL": "https://github.com/EPXiaohua/MD3Music-iOS"
+  },
+  "com.mengangs.Cloudn": {
+   "stars": 314,
+   "repoURL": "https://github.com/mengangs/Cloudn"
+  },
+  "com.miguel.psx3ios": {
+   "stars": 77,
+   "repoURL": "https://github.com/xmiguel911x/PSX3IOS"
+  },
+  "com.moffatman.chan": {
+   "stars": 547,
+   "repoURL": "https://github.com/moffatman/chan"
+  },
+  "com.mori.downloader": {
+   "stars": 658,
+   "repoURL": "https://github.com/coflyn/Mori"
+  },
+  "com.music.bitchord": {
+   "stars": 126,
+   "repoURL": "https://github.com/maanya145/BitChord-iOS"
+  },
+  "com.mystyle.purelive.liu": {
+   "stars": 4678,
+   "repoURL": "https://github.com/liuchuancong/pure_live"
+  },
+  "com.naine.doer": {
+   "stars": 40,
+   "repoURL": "https://github.com/moliango/doer"
+  },
+  "com.neogamelab.neostation": {
+   "stars": 247,
+   "repoURL": "https://github.com/TarbleFR/RewindBox"
+  },
+  "com.nusanx.studio": {
+   "stars": 160,
+   "repoURL": "https://github.com/optimalabsistem/NusaNX"
+  },
+  "com.nuvio.media": {
+   "stars": 5359,
+   "repoURL": "https://github.com/NuvioMedia/NuvioMobile"
+  },
+  "com.ooiua.hongguo.ios": {
+   "stars": 120,
+   "repoURL": "https://github.com/OOIUa/hongguo-ios"
+  },
+  "com.pxx917144686.App": {
+   "stars": 569,
+   "repoURL": "https://github.com/pxx917144686/APP"
+  },
+  "com.rayc.cilicili": {
+   "stars": 363,
+   "repoURL": "https://github.com/Rone89/cilicili"
+  },
+  "com.research.metricmeasurement-poc": {
+   "stars": 129,
+   "repoURL": "https://github.com/abooodix0/SysMetricMeasurement"
+  },
+  "com.rileytestut.AltStore": {
+   "stars": 15485,
+   "repoURL": "https://github.com/altstoreio/AltStore"
+  },
+  "com.roooot.lara": {
+   "stars": 968,
+   "repoURL": "https://github.com/Ping-2o/lara-f2"
+  },
+  "com.rushhours.app": {
+   "stars": 2,
+   "repoURL": "https://github.com/ekomlenovic/rush_hour_ios_android"
+  },
+  "com.sean.roamcontrol": {
+   "stars": 2384,
+   "repoURL": "https://github.com/seanhowarthdev/Roam-Control"
+  },
+  "com.shirox.app": {
+   "stars": 89,
+   "repoURL": "https://github.com/xibrox/Shirox"
+  },
+  "com.silverphase.editor": {
+   "stars": 94,
+   "repoURL": "https://github.com/akinal5765-byte/Silverphase"
+  },
+  "com.sngx.getipa": {
+   "stars": 82,
+   "repoURL": "https://github.com/sngxpro3/Getipa"
+  },
+  "com.stik.stikdebug": {
+   "stars": 3724,
+   "repoURL": "https://github.com/StikDebug/StikDebug"
+  },
+  "com.suversal.wrappin": {
+   "stars": 1568,
+   "repoURL": "https://github.com/suversal/WrapPin"
+  },
+  "com.suwayomi.tachideskSorayomi": {
+   "stars": 199,
+   "repoURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru"
+  },
+  "com.thm.orcaios": {
+   "stars": 121,
+   "repoURL": "https://github.com/huami1314/orca-ios"
+  },
+  "com.twindesk.ios": {
+   "stars": 8793,
+   "repoURL": "https://github.com/InukaAsith/TwinDesk"
+  },
+  "com.utmapp.UTM": {
+   "stars": 37727,
+   "repoURL": "https://github.com/utmapp/UTM"
+  },
+  "com.verback.YTLite": {
+   "stars": 468,
+   "repoURL": "https://github.com/verback2308/Opaline"
+  },
+  "com.vsvirskyi.phoneshare": {
+   "stars": 121,
+   "repoURL": "https://github.com/viktor-svirsky/tether"
+  },
+  "com.weiranzhang.Hackers": {
+   "stars": 776,
+   "repoURL": "https://github.com/weiran/Hackers"
+  },
+  "com.willfaust.madeora": {
+   "stars": 3665,
+   "repoURL": "https://github.com/willfaust/Madeira"
+  },
+  "com.wm0104.RepoPocket": {
+   "stars": 65,
+   "repoURL": "https://github.com/wm0104/RepoPocket"
+  },
+  "com.wqguard.app": {
+   "stars": 189,
+   "repoURL": "https://github.com/Kianuni/WQGuard"
+  },
+  "com.xitrix.iTorrent2": {
+   "stars": 3494,
+   "repoURL": "https://github.com/XITRIX/iTorrent"
+  },
+  "com.xuegao.theosmobilecompiler": {
+   "stars": 192,
+   "repoURL": "https://github.com/yangokok886/dylix"
+  },
+  "com.xycz.simple-live": {
+   "stars": 1700,
+   "repoURL": "https://github.com/June6699/dart_simple_live"
+  },
+  "com.yoroin.globalrefresh": {
+   "stars": 539,
+   "repoURL": "https://github.com/Yoroin/GlobalRefresh-PiP"
+  },
+  "com.zarz.mornye": {
+   "stars": 9210,
+   "repoURL": "https://github.com/mornyeapp/Mornye"
+  },
+  "com.zephyr.breeze": {
+   "stars": 3544,
+   "repoURL": "https://github.com/breeze-project-org/Breeze"
+  },
+  "com.zeroxjf.ios-cyanide1": {
+   "stars": 745,
+   "repoURL": "https://github.com/kolbicz/Cyanide-terminus"
+  },
+  "com.zhangfuhao.wqtoolkit": {
+   "stars": 134,
+   "repoURL": "https://github.com/MchinaMd57764/WQToolkit"
+  },
+  "com.zhosix.glass": {
+   "stars": 311,
+   "repoURL": "https://github.com/zhosix/LiquidGlassHelper"
+  },
+  "cz.kolbi.wqfiles": {
+   "stars": 2601,
+   "repoURL": "https://github.com/kolbicz/WQFiles"
+  },
+  "dev.bilisail.bilisail": {
+   "stars": 1505,
+   "repoURL": "https://github.com/CKopoer/BiliSail"
+  },
+  "dev.huichen.atlas": {
+   "stars": 325,
+   "repoURL": "https://github.com/Ckxkx/account-atlas"
+  },
+  "dev.ibuilder.app": {
+   "stars": 115,
+   "repoURL": "https://github.com/Absenti/iBuilder"
+  },
+  "dev.infinityf4p.tiebapure": {
+   "stars": 427,
+   "repoURL": "https://github.com/infinityf4p/TiebaPure-iOS"
+  },
+  "dev.linuxrunner.app": {
+   "stars": 1728,
+   "repoURL": "https://github.com/mxhm11cr/LinuxRunner"
+  },
+  "dev.margbug.mydouyin.ios": {
+   "stars": 8036,
+   "repoURL": "https://github.com/margbug01/MyDouyin"
+  },
+  "dev.melee.melee-pc.KMT3995P5V": {
+   "stars": 651,
+   "repoURL": "https://github.com/999sian/melee-pc"
+  },
+  "dev.playport.app": {
+   "stars": 956,
+   "repoURL": "https://github.com/playportdev/playport"
+  },
+  "dev.twilitrealm.dusk": {
+   "stars": 6779,
+   "repoURL": "https://github.com/TwilitRealm/dusklight"
+  },
+  "io.github.emupc.EmuPC": {
+   "stars": 71,
+   "repoURL": "https://github.com/yabdelsa2862-lab/EmuPC"
+  },
+  "io.github.johnny901901901.applesauce": {
+   "stars": 21,
+   "repoURL": "https://github.com/0xjohnnydev/Applesauce"
+  },
+  "io.github.vrcmteam.vrcm": {
+   "stars": 191,
+   "repoURL": "https://github.com/vrcm-team/VRCM"
+  },
+  "io.nekohasekai.screensharing": {
+   "stars": 543,
+   "repoURL": "https://github.com/nekohasekai/open-screen-sharing"
+  },
+  "io.nekohasekai.swipt": {
+   "stars": 683,
+   "repoURL": "https://github.com/swipt-automation/swipt"
+  },
+  "life.vae.Swiftlili": {
+   "stars": 17,
+   "repoURL": "https://github.com/un1dea/Swiftlili"
+  },
+  "me.oatmealdome.DolphiniOS-njb-patreon-beta": {
+   "stars": 612,
+   "repoURL": "https://github.com/OatmealDome/dolphin-ios"
+  },
+  "me.rrmm.douduo": {
+   "stars": 667,
+   "repoURL": "https://github.com/81199000/DouDuo"
+  },
+  "me.rrmm.hongguo": {
+   "stars": 299,
+   "repoURL": "https://github.com/81199000/GuoDuo"
+  },
+  "moye.MeloX": {
+   "stars": 816,
+   "repoURL": "https://github.com/youshen2/MeloX"
+  },
+  "mumu.pduola.HDManager": {
+   "stars": 532,
+   "repoURL": "https://github.com/hseons/WQManager"
+  },
+  "mumu.pduola.WQManager": {
+   "stars": 532,
+   "repoURL": "https://github.com/hseons/WQManager"
+  },
+  "nl.jknaapen.fladder": {
+   "stars": 2809,
+   "repoURL": "https://github.com/DonutWare/Fladder"
+  },
+  "novadev.iram-plus": {
+   "stars": 148,
+   "repoURL": "https://github.com/NexSideloading/iRAM-Plus"
+  },
+  "opensource.pikapika": {
+   "stars": 8589,
+   "repoURL": "https://github.com/ComicSparks/pikapika"
+  },
+  "org.animeko.animeko": {
+   "stars": 23010,
+   "repoURL": "https://github.com/open-ani/animeko"
+  },
+  "org.d2rmobile.app": {
+   "stars": 449,
+   "repoURL": "https://github.com/d2r-mobile/d2r-mobile"
+  },
+  "org.eu.eslzzyl.Pixiv-SwiftUI": {
+   "stars": 149,
+   "repoURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI"
+  },
+  "org.moviepilot.app": {
+   "stars": 202,
+   "repoURL": "https://github.com/jxxghp/MoviePilot-App"
+  },
+  "org.spotube.spotube.Spotube": {
+   "stars": 51700,
+   "repoURL": "https://github.com/team-spotube/spotube"
+  },
+  "org.zhaohe.MiniWatts": {
+   "stars": 754,
+   "repoURL": "https://github.com/ResistanceTo/MiniWatts"
+  },
+  "pro.areu.rich4": {
+   "stars": 1209,
+   "repoURL": "https://github.com/iam567/rich4-renew-app"
+  },
+  "ryuk2.anoxclan.com": {
+   "stars": 222,
+   "repoURL": "https://github.com/faroukbmiled/RyukSign"
+  },
+  "sb.moe.kumone-ios": {
+   "stars": 1564,
+   "repoURL": "https://github.com/missuo/kumone"
+  },
+  "software.iridium": {
+   "stars": 92,
+   "repoURL": "https://github.com/intraducine/iridium"
+  },
+  "thewonderofyou.Feather": {
+   "stars": 5569,
+   "repoURL": "https://github.com/claration/feather"
+  },
+  "tv.danmaku.bilianime": {
+   "stars": 79,
+   "repoURL": "https://github.com/lcmovie/BiliSponsorBlock-ios"
+  },
+  "wiki.qaq.Asspp": {
+   "stars": 6132,
+   "repoURL": "https://github.com/Lakr233/Asspp"
+  },
+  "wiki.qaq.GhostRemote": {
+   "stars": 191,
+   "repoURL": "https://github.com/owngoal-dev/iGhostVT"
+  }
+ }
+}
