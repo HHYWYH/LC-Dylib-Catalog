@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:15:15Z",
+  "generatedAt": "2027-01-02T05:29:20Z",
   "plugins": [
     {
       "approved": {
@@ -57,8 +57,8 @@
       "author": "123huaiyy",
       "repo": "123huaiyy/LCAnimeTheme",
       "description": {
-        "zh": "二次元主题桌面，默认主题已内置，更多 .lctheme 主题包去 Release 自行导入。与 LC-SanHeYi 三合一冲突",
-        "en": "Anime themed home screen, default theme built in; extra .lctheme packs via Release. Conflicts with LC-SanHeYi"
+        "zh": "二次元主题桌面，默认主题已内置，支持 .lctheme 主题包",
+        "en": "Anime themed home screen with a built-in default theme and .lctheme theme pack support"
       },
       "category": "host-ui",
       "placement": "uiaddons",
@@ -106,8 +106,8 @@
       "author": "RainHuih",
       "repo": "RainHuih/LCAppUpdater",
       "description": {
-        "zh": "旧式安装（全局 Tweaks+宿主注入），只展示：源与插件更新管理。资产无签名空间，手动模块页导入可能闪退；与 LC-SanHeYi 冲突",
-        "en": "Legacy install (global Tweaks + host injection), display only: source/tweak update management. Asset has no signature space; manual module import may crash; conflicts with LC-SanHeYi"
+        "zh": "源与插件更新管理",
+        "en": "Source and tweak update management"
       },
       "category": "host-ui",
       "placement": "global-inject",
@@ -153,8 +153,8 @@
       "author": "dompling",
       "repo": "dompling/LC-SS-widget-export",
       "description": {
-        "zh": "悬浮微珠入口与小组件。与 LC-SanHeYi 三合一冲突",
-        "en": "Floating widget entry. Conflicts with LC-SanHeYi"
+        "zh": "悬浮微珠入口与小组件",
+        "en": "Floating widget entry and widgets"
       },
       "category": "host-ui",
       "placement": "uiaddons",
@@ -196,53 +196,6 @@
       "size": 1661872
     },
     {
-      "schemaVersion": 1,
-      "id": "lc-grid-layout",
-      "name": {
-        "zh": "LCGridLayout",
-        "en": "LCGridLayout"
-      },
-      "author": "Kan9e",
-      "repo": "Kan9e/LCGridLayout",
-      "description": {
-        "zh": "旧式安装（全局根目录+宿主注入，需 LC 3.8.0+），只展示：网格桌面。全局仅一个条目时可能被跳过加载；与 LC-SanHeYi 冲突",
-        "en": "Legacy install (global root + host injection, LC 3.8.0+), display only: grid home screen. May be skipped when it is the only global entry; conflicts with LC-SanHeYi"
-      },
-      "category": "host-ui",
-      "placement": "global-inject",
-      "assetPattern": "LCGridLayout_v{version}.dylib",
-      "installName": "LCGridLayout.dylib",
-      "license": "AGPL-3.0",
-      "sourceAvailable": true,
-      "selfMade": false,
-      "requires": {
-        "capabilities": [],
-        "minIOS": "15.0"
-      },
-      "conflicts": [
-        "lc-sanheyi"
-      ],
-      "overlaps": [
-        "lc-iosnative"
-      ],
-      "status": "display-only",
-      "trustTier": "manual",
-      "verifiedAt": "2027-01-01",
-      "approved": {
-        "version": "0.0.6",
-        "assetURL": "https://github.com/Kan9e/LCGridLayout/releases/download/v0.0.6/LCGridLayout_v0.0.6.dylib",
-        "sha256": "7a0f9b9f3395ced2da7013f25861f65a39737a4a958138d2108e9985cfcaa454",
-        "uuids": {
-          "arm64": "C8E447882548345089334FDC04D8C0FD"
-        },
-        "publishedAt": "2026-11-29T09:59:32Z",
-        "approvedAt": "2027-01-01"
-      },
-      "latestSeen": null,
-      "stars": 150,
-      "size": 459632
-    },
-    {
       "approved": {
         "approvedAt": "2027-01-01",
         "assetURL": "https://github.com/boshao1996/LC-iOSNative/releases/download/v1.5/LC-iOSNative_v1.5.dylib",
@@ -260,8 +213,8 @@
         "lc-sanheyi"
       ],
       "description": {
-        "en": "iOS-native style home screen, app sources and module management. Conflicts with LC-SanHeYi; do not install together",
-        "zh": "iOS 原生风桌面、软件源与模块管理。与 LC-SanHeYi 三合一冲突，不能同装"
+        "zh": "iOS 原生风桌面、软件源与模块管理",
+        "en": "iOS-native style home screen, app sources and module management"
       },
       "id": "lc-iosnative",
       "installName": "LC-iOSNative.dylib",
@@ -304,8 +257,8 @@
       "author": "123huaiyy",
       "repo": "123huaiyy/LCModHub",
       "description": {
-        "zh": "游戏 Mod 工坊，涉及 Steam/N 网账号登录与 Mod 下载，登录前请自行评估",
-        "en": "Game mod workshop involving Steam/Nexus account login and mod downloads; assess before signing in"
+        "zh": "游戏 Mod 工坊，支持 Steam/N 网账号登录与 Mod 下载",
+        "en": "Game mod workshop with Steam/Nexus account sign-in and mod downloads"
       },
       "category": "host-ui",
       "placement": "uiaddons",
@@ -357,13 +310,12 @@
         "lc-iosnative",
         "lc-floating-menu",
         "lc-anime-theme",
-        "lc-grid-layout",
         "lc-switcher",
         "lc-app-updater"
       ],
       "description": {
-        "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一。与 LC-iOSNative、LCFloatingMenu、LCAnimeTheme、LCGridLayout、LCSwitcher、LCAppUpdater 冲突，不能同装",
-        "en": "Floating dock, source/update management and themed home screen in one. Conflicts with LC-iOSNative, LCFloatingMenu, LCAnimeTheme, LCGridLayout, LCSwitcher and LCAppUpdater"
+        "zh": "微珠悬浮坞、源与更新管理、主题桌面三合一",
+        "en": "Floating dock, source/update management and themed home screen in one"
       },
       "id": "lc-sanheyi",
       "installName": "LC-SanHeYi.dylib",
@@ -406,8 +358,8 @@
       "author": "oilycn",
       "repo": "oilycn/LCSwitcher",
       "description": {
-        "zh": "旧式安装（全局根目录+宿主注入），只展示：应用切换器。与 LC-SanHeYi 冲突",
-        "en": "Legacy install (global root + host injection), display only: app switcher. Conflicts with LC-SanHeYi"
+        "zh": "应用切换器",
+        "en": "App switcher"
       },
       "category": "host-ui",
       "placement": "global-inject",
@@ -453,27 +405,29 @@
       "author": "githubdulong",
       "repo": "githubdulong/LCUpdateChecker",
       "description": {
-        "zh": "旧式安装（Tweaks 根目录+宿主注入），只展示：应用更新检查、桌面宠物与全量备份",
-        "en": "Legacy install (Tweaks root + host injection), display only: update checks, desktop pet and full backup"
+        "zh": "应用更新检查、桌面宠物与全量备份",
+        "en": "Update checks, desktop pet and full backup"
       },
       "category": "host-ui",
-      "placement": "global-inject",
+      "placement": "uiaddons",
       "assetPattern": "LCUpdateChecker.dylib",
       "installName": "LCUpdateChecker.dylib",
       "license": "MIT",
       "sourceAvailable": true,
       "selfMade": false,
       "requires": {
-        "capabilities": [],
+        "capabilities": [
+          "uiaddons"
+        ],
         "minIOS": "15.0"
       },
       "conflicts": [],
       "overlaps": [
         "sources-plus"
       ],
-      "status": "display-only",
+      "status": "active",
       "trustTier": "manual",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "approved": {
         "version": "0.9.32",
         "assetURL": "https://github.com/githubdulong/LCUpdateChecker/releases/download/v0.9.32/LCUpdateChecker.dylib",
