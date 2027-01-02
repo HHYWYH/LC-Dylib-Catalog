@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:19:37Z",
+  "generatedAt": "2027-01-02T04:52:26Z",
   "plugins": [
     {
       "approved": {
@@ -23,7 +23,7 @@
       },
       "id": "lc-advanced-background",
       "installName": "LCAdvancedBackground.dylib",
-      "license": null,
+      "license": "MIT",
       "name": "LC高级后台",
       "overlaps": [],
       "placement": "uiaddons",
@@ -131,7 +131,7 @@
         "approvedAt": "2027-01-01"
       },
       "latestSeen": null,
-      "stars": 29,
+      "stars": 30,
       "size": 3385808
     },
     {
@@ -180,7 +180,7 @@
         "LCFloatingMenu"
       ],
       "latestSeen": null,
-      "stars": 422,
+      "stars": 425,
       "size": 1661872
     },
     {
@@ -273,7 +273,7 @@
         "LC-iOSNative"
       ],
       "latestSeen": null,
-      "stars": 33,
+      "stars": 32,
       "size": 1863648
     },
     {
@@ -458,7 +458,7 @@
         "LCUpdateChecker"
       ],
       "latestSeen": null,
-      "stars": 187,
+      "stars": 188,
       "size": 1518416
     },
     {
@@ -483,8 +483,8 @@
       },
       "id": "sources-plus",
       "installName": "LCSourcesPlus.dylib",
-      "license": null,
-      "name": "源+ Sources+",
+      "license": "MIT",
+      "name": "源+",
       "overlaps": [],
       "placement": "uiaddons",
       "repo": "HHYWYH/LC-SourcesPlus",
@@ -501,7 +501,7 @@
       "trustTier": "self",
       "verifiedAt": "2027-01-02",
       "latestSeen": null,
-      "stars": 45,
+      "stars": 46,
       "size": 4587584
     }
   ]
