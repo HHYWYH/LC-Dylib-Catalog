@@ -1,14 +1,14 @@
 {
   "approved": {
     "approvedAt": "2027-01-02",
-    "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.0/LCSourcesPlus.dylib",
-    "build": 4,
-    "publishedAt": "2027-01-01T16:57:00Z",
-    "sha256": "3109d53ae7cf4d0380b08451f6689c0c86095dcc9407faed5e035c414113fbb6",
+    "assetURL": "https://github.com/HHYWYH/LC-SourcesPlus/releases/download/v2.1.1/LCSourcesPlus.dylib",
+    "build": 0,
+    "publishedAt": "2027-01-02T06:09:26Z",
+    "sha256": "859762039c44216c5ae23ebd8344b59d59b3f1e83dbddcf87081032e236755ca",
     "uuids": {
-      "arm64": "C9DC7265666B38A68B8BFE20301CA948"
+      "arm64": "D7BAA09E39C1300BA206E3F5B5B92D42"
     },
-    "version": "2.1.0"
+    "version": "2.1.1"
   },
   "assetPattern": "LCSourcesPlus.dylib",
   "author": "HHYWYH",
@@ -21,7 +21,10 @@
   "id": "sources-plus",
   "installName": "LCSourcesPlus.dylib",
   "license": "MIT",
-  "name": {"zh": "源+", "en": "Sources+"},
+  "name": {
+    "en": "Sources+",
+    "zh": "源+"
+  },
   "overlaps": [],
   "placement": "uiaddons",
   "repo": "HHYWYH/LC-SourcesPlus",
