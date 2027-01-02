@@ -5,8 +5,8 @@
   "author": "dompling",
   "repo": "dompling/LC-SS-widget-export",
   "description": {
-    "zh": "悬浮微珠入口与小组件。官方推荐放置未确认，先只展示；与 LC-SanHeYi 三合一冲突",
-    "en": "Floating widget entry. Official placement unconfirmed, display only for now; conflicts with LC-SanHeYi"
+    "zh": "悬浮微珠入口与小组件。与 LC-SanHeYi 三合一冲突",
+    "en": "Floating widget entry. Conflicts with LC-SanHeYi"
   },
   "category": "host-ui",
   "placement": "uiaddons",
@@ -27,9 +27,9 @@
   "overlaps": [
     "lc-advanced-background"
   ],
-  "status": "display-only",
+  "status": "active",
   "trustTier": "manual",
-  "verifiedAt": "2027-01-01",
+  "verifiedAt": "2027-01-02",
   "approved": {
     "version": "1.0.52",
     "assetURL": "https://github.com/dompling/LC-SS-widget-export/releases/download/1.0.52/LCFloatingMenu.dylib",
