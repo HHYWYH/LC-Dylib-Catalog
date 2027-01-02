@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T04:52:26Z",
+  "generatedAt": "2027-01-02T04:54:27Z",
   "plugins": [
     {
       "approved": {
@@ -24,7 +24,10 @@
       "id": "lc-advanced-background",
       "installName": "LCAdvancedBackground.dylib",
       "license": "MIT",
-      "name": "LC高级后台",
+      "name": {
+        "zh": "LC高级后台",
+        "en": "LC Advanced Background"
+      },
       "overlaps": [],
       "placement": "uiaddons",
       "repo": "HHYWYH/LC-Advanced-Background",
@@ -47,7 +50,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-anime-theme",
-      "name": "LCAnimeTheme",
+      "name": {
+        "zh": "LCAnimeTheme",
+        "en": "LCAnimeTheme"
+      },
       "author": "123huaiyy",
       "repo": "123huaiyy/LCAnimeTheme",
       "description": {
@@ -93,7 +99,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-app-updater",
-      "name": "LCAppUpdater",
+      "name": {
+        "zh": "LCAppUpdater",
+        "en": "LCAppUpdater"
+      },
       "author": "RainHuih",
       "repo": "RainHuih/LCAppUpdater",
       "description": {
@@ -137,7 +146,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-floating-menu",
-      "name": "LCFloatingMenu 微珠",
+      "name": {
+        "zh": "LCFloatingMenu 微珠",
+        "en": "LCFloatingMenu"
+      },
       "author": "dompling",
       "repo": "dompling/LC-SS-widget-export",
       "description": {
@@ -186,7 +198,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-grid-layout",
-      "name": "LCGridLayout",
+      "name": {
+        "zh": "LCGridLayout",
+        "en": "LCGridLayout"
+      },
       "author": "Kan9e",
       "repo": "Kan9e/LCGridLayout",
       "description": {
@@ -251,7 +266,10 @@
       "id": "lc-iosnative",
       "installName": "LC-iOSNative.dylib",
       "license": "AGPL-3.0",
-      "name": "LC-iOSNative",
+      "name": {
+        "zh": "LC-iOSNative",
+        "en": "LC-iOSNative"
+      },
       "overlaps": [
         "sources-plus"
       ],
@@ -279,7 +297,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-mod-hub",
-      "name": "LCModHub",
+      "name": {
+        "zh": "LCModHub",
+        "en": "LCModHub"
+      },
       "author": "123huaiyy",
       "repo": "123huaiyy/LCModHub",
       "description": {
@@ -347,7 +368,10 @@
       "id": "lc-sanheyi",
       "installName": "LC-SanHeYi.dylib",
       "license": "AGPL-3.0",
-      "name": "LC-SanHeYi 三合一",
+      "name": {
+        "zh": "LC-SanHeYi 三合一",
+        "en": "LC-SanHeYi"
+      },
       "overlaps": [
         "sources-plus"
       ],
@@ -375,7 +399,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-switcher",
-      "name": "LCSwitcher",
+      "name": {
+        "zh": "LCSwitcher",
+        "en": "LCSwitcher"
+      },
       "author": "oilycn",
       "repo": "oilycn/LCSwitcher",
       "description": {
@@ -419,7 +446,10 @@
     {
       "schemaVersion": 1,
       "id": "lc-update-checker",
-      "name": "LCUpdateChecker",
+      "name": {
+        "zh": "LCUpdateChecker",
+        "en": "LCUpdateChecker"
+      },
       "author": "githubdulong",
       "repo": "githubdulong/LCUpdateChecker",
       "description": {
@@ -484,7 +514,10 @@
       "id": "sources-plus",
       "installName": "LCSourcesPlus.dylib",
       "license": "MIT",
-      "name": "源+",
+      "name": {
+        "zh": "源+",
+        "en": "Sources+"
+      },
       "overlaps": [],
       "placement": "uiaddons",
       "repo": "HHYWYH/LC-SourcesPlus",
