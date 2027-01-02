@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "lc-floating-menu",
-  "name": {"zh": "LCFloatingMenu 微珠", "en": "LCFloatingMenu"},
+  "name": {
+    "zh": "LCFloatingMenu 微珠",
+    "en": "LCFloatingMenu"
+  },
   "author": "dompling",
   "repo": "dompling/LC-SS-widget-export",
   "description": {
-    "zh": "悬浮微珠入口与小组件。与 LC-SanHeYi 三合一冲突",
-    "en": "Floating widget entry. Conflicts with LC-SanHeYi"
+    "zh": "悬浮微珠入口与小组件",
+    "en": "Floating widget entry and widgets"
   },
   "category": "host-ui",
   "placement": "uiaddons",

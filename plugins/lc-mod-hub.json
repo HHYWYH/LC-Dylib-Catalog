@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "lc-mod-hub",
-  "name": {"zh": "LCModHub", "en": "LCModHub"},
+  "name": {
+    "zh": "LCModHub",
+    "en": "LCModHub"
+  },
   "author": "123huaiyy",
   "repo": "123huaiyy/LCModHub",
   "description": {
-    "zh": "游戏 Mod 工坊，涉及 Steam/N 网账号登录与 Mod 下载，登录前请自行评估",
-    "en": "Game mod workshop involving Steam/Nexus account login and mod downloads; assess before signing in"
+    "zh": "游戏 Mod 工坊，支持 Steam/N 网账号登录与 Mod 下载",
+    "en": "Game mod workshop with Steam/Nexus account sign-in and mod downloads"
   },
   "category": "host-ui",
   "placement": "uiaddons",

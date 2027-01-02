@@ -16,13 +16,16 @@
     "lc-sanheyi"
   ],
   "description": {
-    "en": "iOS-native style home screen, app sources and module management. Conflicts with LC-SanHeYi; do not install together",
-    "zh": "iOS 原生风桌面、软件源与模块管理。与 LC-SanHeYi 三合一冲突，不能同装"
+    "zh": "iOS 原生风桌面、软件源与模块管理",
+    "en": "iOS-native style home screen, app sources and module management"
   },
   "id": "lc-iosnative",
   "installName": "LC-iOSNative.dylib",
   "license": "AGPL-3.0",
-  "name": {"zh": "LC-iOSNative", "en": "LC-iOSNative"},
+  "name": {
+    "zh": "LC-iOSNative",
+    "en": "LC-iOSNative"
+  },
   "overlaps": [
     "sources-plus"
   ],

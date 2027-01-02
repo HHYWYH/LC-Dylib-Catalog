@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "lc-anime-theme",
-  "name": {"zh": "LCAnimeTheme", "en": "LCAnimeTheme"},
+  "name": {
+    "zh": "LCAnimeTheme",
+    "en": "LCAnimeTheme"
+  },
   "author": "123huaiyy",
   "repo": "123huaiyy/LCAnimeTheme",
   "description": {
-    "zh": "二次元主题桌面，默认主题已内置，更多 .lctheme 主题包去 Release 自行导入。与 LC-SanHeYi 三合一冲突",
-    "en": "Anime themed home screen, default theme built in; extra .lctheme packs via Release. Conflicts with LC-SanHeYi"
+    "zh": "二次元主题桌面，默认主题已内置，支持 .lctheme 主题包",
+    "en": "Anime themed home screen with a built-in default theme and .lctheme theme pack support"
   },
   "category": "host-ui",
   "placement": "uiaddons",
